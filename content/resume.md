@@ -8,18 +8,27 @@ icon: "📜"
 
 ## Summary
 
-Linux infrastructure and automation engineer with 20+ years of hands-on systems experience and a track record of shipping at Intel. Currently automating IT lab compute provisioning at Intel using Ansible, AWX, FOG and Python. Prior Intel work includes building a PXE/iPXE provisioning platform that cut environment reproduction time by 50%, owning software legal compliance and release engineering for Cisco-bound network driver releases, and 100G network validation. Comfortable from kernel and bootloader up through Kubernetes, CI/CD, and full-stack web applications. Based in Portland, OR metro.
+Software QA Engineer based in Beaverton, Oregon. I build automated labs that reproduce complex environments and test how they behave across Windows, Linux, and Kubernetes. I've worked with Linux since 2002. At Intel, I cut environment reproduction time in half for my validation team and managed release builds and software legal compliance for Cisco-bound network drivers.
 
 ## Professional Experience
+
+### Software QA Engineer
+
+#### DH2i | Clackamas, Oregon
+
+{{< date >}}Jul 2026 – Present{{< /date >}}
+
+- Building a QA lab that provisions VM clusters from a JSON specification using **Packer, Terraform, and Ansible**.
+- Built tools to deploy and validate **Microsoft SQL Server** clusters running **DxEnterprise** on Windows, Linux, and Kubernetes (**DxOperator** on k3s).
 
 ### Data Center / Systems Administrator
 
 #### Kelly OCG at Intel Corporation | Hillsboro, Oregon
 
-{{< date >}}Feb 2026 – Present{{< /date >}}
+{{< date >}}Feb 2026 – Jul 2026{{< /date >}}
 
-- Automating IT lab compute infrastructure using **Ansible, AWX, FOG** and **Python** for OS provisioning and configuration management across Intel's Global IT Lab Compute.
-- Building data visualization dashboards in **Grafana** and proprietary Intel tools to surface provisioning metrics and failure rates across lab environments.
+- Automated IT lab compute infrastructure using **Ansible, AWX, FOG** and **Python** for OS provisioning and configuration management across Intel's Global IT Lab Compute.
+- Built data visualization dashboards in **Grafana** and proprietary Intel tools to surface provisioning metrics and failure rates across lab environments.
 
 ### Inventory Clerk — Process Automation
 
@@ -39,7 +48,7 @@ Linux infrastructure and automation engineer with 20+ years of hands-on systems 
 - Senior-level code review and software engineering spec work for contracts producing training data for large language models.
 - Performed augmentation passes on engineering specifications and issue tracker content; reviewed code submissions for technical correctness and quality.
 
-### Technology Program/Project Management Analyst
+### Technology Project/Program Management Analyst
 *Acting role: Software Legal Compliance Liaison & Release Engineer*
 
 #### Intel Corporation | Hillsboro, Oregon
@@ -64,7 +73,7 @@ Linux infrastructure and automation engineer with 20+ years of hands-on systems 
 
 ### Engineer I — Network Validation
 
-#### Kelly Services at Intel | Hillsboro, Oregon
+#### Kelly OCG at Intel Corporation | Hillsboro, Oregon
 
 {{< date >}}Aug 2021 – Jun 2022{{< /date >}}
 
@@ -83,15 +92,19 @@ Linux infrastructure and automation engineer with 20+ years of hands-on systems 
 
 {{< date >}}2002 – 2019{{< /date >}}
 
-- **Lakeshore Technical College** — IT Support (2019)
-- **Central Oregon Internet** — Linux Sysadmin & Technical Support (2002–2003)
+- **Lakeshore Technical College** — Supported Windows and macOS clients on a Windows enterprise network (Jun – Nov 2019)
+- **Central Oregon Internet** — Maintained Debian servers, built spam and virus filters, and supported Windows, macOS, and Linux clients (Mar 2002 – Jun 2003)
 - Continuous self-directed work in open-source systems, Linux administration, networking, and automation throughout this period.
 
 ## Selected Projects
 
+### Noodlebot
+
+Built a workflow that turns written plans into pull requests. AI agents write tests first, implement the changes, and submit them for independent agent review and CI checks. I review each pull request before merging. In one two-week period, Noodlebot produced 194 of the 206 pull requests I merged across my projects.
+
 ### The Monolith — Cross-Architecture Linux Live ISO Builder
 
-{{< projectlinks github="https://github.com/tuckermclean/linux-live-iso-factory" live="https://themonolith.s3.amazonaws.com/index.html" >}}
+{{< projectlinks github="https://github.com/tuckermclean/themonolith" live="https://themonolith.s3.amazonaws.com/index.html" >}}
 
 Built a deterministic, Docker-based build system that cross-compiles a complete bootable Linux system targeting i486 through modern x86. Gentoo crossdev toolchain with musl libc. Full attestation stack including Syft, Grype, and SLSA Provenance. Every binary statically linked to eliminate runtime dependencies and minimize seek latency on optical media. SquashFS root with overlayfs, hybrid UEFI and BIOS boot, kernel 6.12 LTS, pinned package versions with checksum verification. Full GNU userland with networking, SSH, text editors, and games. Boots on hardware spanning 30+ years of x86 architecture. 
 
@@ -105,14 +118,15 @@ Designed and built a full-stack application that scores historical figures acros
 
 {{< projectlinks github="https://github.com/tuckermclean/k3s-lab" >}}
 
-Architected and operate a multi-node K3s cluster spanning bare metal and cloud VMs. GitOps via FluxCD, Traefik ingress, Longhorn distributed storage, Authentik SSO, full observability stack. Runs production workloads including media ingestion pipelines, web applications, and automation services.
+Architected and operate a highly available three-node K3s cluster spanning bare metal and cloud VMs. GitOps via FluxCD, Traefik ingress, Longhorn distributed storage, Authentik SSO, full observability stack. Runs production workloads including media ingestion pipelines, web applications, and automation services.
 
 ## Technical Skills
 
 <dl class="skills-grid">
+<dt>Test Automation</dt><dd>Packer, Terraform, Ansible, Microsoft SQL Server clustering, DxEnterprise, DxOperator</dd>
 <dt>Platforms</dt><dd>Linux (Debian, Ubuntu, RHEL, Arch, Gentoo), BSD, Windows Server, VMware ESXi, Proxmox</dd>
 <dt>Infrastructure</dt><dd>Kubernetes/K3s, Docker, Helm, FluxCD, Terraform, Ansible/AWX, Traefik, Nginx, Longhorn, JuiceFS, FOG</dd>
-<dt>Cloud</dt><dd>AWS (S3, Lambda, API Gateway, CloudFront, Route 53), hybrid cloud architecture</dd>
+<dt>Cloud</dt><dd>AWS (S3, Lambda, API Gateway, CloudFront, Route 53), cloud-native architecture, hybrid cloud</dd>
 <dt>Networking</dt><dd>WireGuard, VLANs, DHCP/Kea, BIND/DNS, PXE/iPXE, 100G+ fiber, switch automation, RADIUS</dd>
 <dt>Languages</dt><dd>Python, Bash, JavaScript/React, PHP, Go, Rust, Lua</dd>
 <dt>Data &amp; Apps</dt><dd>Django, PostgreSQL, Redis, Celery, REST APIs, Grafana, PowerBI, SAP, LLM integration (OpenAI, Anthropic, Ollama)</dd>
@@ -123,4 +137,4 @@ Architected and operate a multi-node K3s cluster spanning bare metal and cloud V
 
 ## Education & Certifications
 
-**Lakeshore Technical College** — IT Networking coursework &ensp;|&ensp; CompTIA A+ &ensp;|&ensp; AWS Certified Cloud Practitioner
+**Lakeshore College** — IT Networking coursework (Sep 2018 – Dec 2019) &ensp;|&ensp; CompTIA A+ &ensp;|&ensp; AWS Certified Cloud Practitioner

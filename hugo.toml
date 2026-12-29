@@ -1,11 +1,12 @@
 baseURL = 'https://tuckermclean.com/'
 languageCode = 'en-us'
-title = 'Tucker McLean — Linux Infrastructure & Automation Engineer'
+title = 'Tucker McLean — Software QA Engineer'
 uglyURLs = true
 publishDir = 'dist'
 disableKinds = ['taxonomy', 'term', 'section']
 
 [params]
+  description = "Software QA Engineer at DH2i based in Beaverton, Oregon. I build automated labs to test SQL Server clusters across Windows, Linux, and Kubernetes."
   author = "Tucker McLean"
   initials = "TM"
   email = "me@tuckermclean.com"
@@ -15,7 +16,7 @@ disableKinds = ['taxonomy', 'term', 'section']
   domain = "tuckermclean.com"
   linkedin = "tucker-mclean"
   github = "tuckermclean"
-  role = "Linux Infrastructure & Automation Engineer"
+  role = "Software QA Engineer"
 
 [markup.goldmark.renderer]
   unsafe = true

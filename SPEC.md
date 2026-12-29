@@ -24,6 +24,8 @@ that idea.
    window stranded in a wrong state.
 5. End-to-end tests assert what is observable in the DOM and the URL, not internals.
 6. Page and post text is the owner's. A node may change markup and front matter, never the owner's words.
+   The owner authorizes S06 alone to refresh the professional copy on Welcome, Intro and Resume from the supplied
+   LinkedIn export and the owner's corrections in PR #45.
 
 ## 3. State
 
@@ -49,7 +51,8 @@ Planned, in this order:
    and set `persist-credentials: false` on the checkout steps (issue #18, node T07).
 4. Keep `AGENTS.md` a spec file (issue #21, node T08): add it to the **Spec files:** line, so the role guard and
    `check-spec-diff.py` keep treating it as one under noodlebot R03, and change nothing else in it.
-5. Nothing else is queued. The owner opens issues for further work.
+5. Refresh the owner's profile for the DH2i role (S06, PR #45).
+6. Nothing else is queued. The owner opens issues for further work.
 
 Known stale details, each left for a later hygiene node:
 

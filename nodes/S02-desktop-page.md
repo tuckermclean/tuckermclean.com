@@ -2,9 +2,9 @@
 
 | Track | Deps | Unlocks | Size |
 |---|---|---|---|
-| done | T01, I02, F01, F02, F03, F04, F05, S01 | S03, S04, S05, T05, T06 | L |
+| done | T01, I02, F01, F02, F03, F04, F05, S01 | S03, S04, S05, S06, T05, T06 | L |
 
-**Owns:** `hugo.toml`, `assets/jsconfig.json`, `content/_index.md`, `layouts/home.html`, `assets/js/main.js`,
+**Owns:** `assets/jsconfig.json`, `content/_index.md`, `assets/js/main.js`,
 `assets/js/window.js`, `assets/css/style.css`, `static/error.html`, `tests/e2e/boot.spec.js`,
 `tests/e2e/chrome.spec.js`, `tests/e2e/desktop.spec.js`, `tests/e2e/windows.spec.js`,
 `tests/e2e/imagezoom.spec.js`, `tests/e2e/dragresize.spec.js`, `tests/e2e/reflow.spec.js`,

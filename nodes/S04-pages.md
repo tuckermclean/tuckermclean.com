@@ -2,10 +2,9 @@
 
 | Track | Deps | Unlocks | Size |
 |---|---|---|---|
-| done | T01, S02 | none | S |
+| done | T01, S02 | S06 | S |
 
-**Owns:** `layouts/pages/`, `layouts/partials/`, `layouts/shortcodes/`, `content/intro.md`, `content/resume.md`,
-`content/welcome.md`
+**Owns:** `layouts/pages/`, `layouts/partials/`, `layouts/shortcodes/`
 
 ## Purpose
 
