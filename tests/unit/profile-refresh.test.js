@@ -26,12 +26,17 @@ describe('Portfolio profile', () => {
     expect(intro).toMatch(/My favorite part of lab work[^\n]*painstakingly[^\n]*watch[^\n]*gather data/);
   });
 
-  it('points both Monolith links to the moved repository and includes Noodlebot', () => {
-    for (const page of [welcome, resume]) {
-      expect(page).toMatch(/https:\/\/github\.com\/tuckermclean\/themonolith[")]/);
+  it('keeps the Monolith link on Welcome and describes Noodlebot on all three pages', () => {
+    expect(welcome).toContain('https://github.com/tuckermclean/themonolith)');
+    for (const page of [welcome, intro, resume]) {
       expect(page).toContain('Noodlebot');
     }
-    expect(intro).toContain('Noodlebot');
+  });
+
+  it('lists resume projects without live or GitHub links', () => {
+    const projects = resume.split('## Selected Projects')[1].split('\n## ')[0];
+    expect(projects).not.toContain('projectlinks');
+    expect(projects).not.toContain('https://github.com/');
   });
 
   it('uses the current role and shared description in search and social previews', () => {
