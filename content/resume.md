@@ -104,19 +104,13 @@ Built a workflow that turns written plans into pull requests. AI agents write te
 
 ### The Monolith — Cross-Architecture Linux Live ISO Builder
 
-{{< projectlinks github="https://github.com/tuckermclean/themonolith" live="https://themonolith.s3.amazonaws.com/index.html" >}}
-
 Built a deterministic, Docker-based build system that cross-compiles a complete bootable Linux system targeting i486 through modern x86. Gentoo crossdev toolchain with musl libc. Full attestation stack including Syft, Grype, and SLSA Provenance. Every binary statically linked to eliminate runtime dependencies and minimize seek latency on optical media. SquashFS root with overlayfs, hybrid UEFI and BIOS boot, kernel 6.12 LTS, pinned package versions with checksum verification. Full GNU userland with networking, SSH, text editors, and games. Boots on hardware spanning 30+ years of x86 architecture. 
 
 ### Personliness — Personality Assessment Platform
 
-{{< projectlinks github="https://github.com/tuckermclean/personliness" live="https://personliness.dcxxiv.com" >}}
-
-Designed and built a full-stack application that scores historical figures across 36 personality traits using an original [psychometric rubric](https://github.com/tuckermclean/personliness/blob/main/RUBRIC.md), then matches users to figures via trait-by-trait similarity analysis. Authored the scoring methodology including anti-halo rules, era normalization, source-critical confidence calibration, and multi-pass LLM refinement — producing defensible scores at $0.20/figure. 140+ figures scored. Stack: Django, React, PostgreSQL, Celery, Redis, Nginx, Docker. LLM integration with OpenAI, Anthropic, and Ollama backends. Deployed on self-hosted Kubernetes.
+Designed and built a full-stack application that scores historical figures across 36 personality traits using an original psychometric rubric, then matches users to figures via trait-by-trait similarity analysis. Authored the scoring methodology including anti-halo rules, era normalization, source-critical confidence calibration, and multi-pass LLM refinement — producing defensible scores at $0.20/figure. 140+ figures scored. Stack: Django, React, PostgreSQL, Celery, Redis, Nginx, Docker. LLM integration with OpenAI, Anthropic, and Ollama backends. Deployed on self-hosted Kubernetes.
 
 ### Hybrid Cloud Kubernetes Platform
-
-{{< projectlinks github="https://github.com/tuckermclean/k3s-lab" >}}
 
 Architected and operate a highly available three-node K3s cluster spanning bare metal and cloud VMs. GitOps via FluxCD, Traefik ingress, Longhorn distributed storage, Authentik SSO, full observability stack. Runs production workloads including media ingestion pipelines, web applications, and automation services.
 
