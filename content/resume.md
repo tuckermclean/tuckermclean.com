@@ -104,7 +104,7 @@ Built a workflow that turns written plans into pull requests. AI agents write te
 
 ### The Monolith — Cross-Architecture Linux Live ISO Builder
 
-{{< projectlinks github="https://github.com/tuckermclean/linux-live-iso-factory" live="https://themonolith.s3.amazonaws.com/index.html" >}}
+{{< projectlinks github="https://github.com/tuckermclean/themonolith" live="https://themonolith.s3.amazonaws.com/index.html" >}}
 
 Built a deterministic, Docker-based build system that cross-compiles a complete bootable Linux system targeting i486 through modern x86. Gentoo crossdev toolchain with musl libc. Full attestation stack including Syft, Grype, and SLSA Provenance. Every binary statically linked to eliminate runtime dependencies and minimize seek latency on optical media. SquashFS root with overlayfs, hybrid UEFI and BIOS boot, kernel 6.12 LTS, pinned package versions with checksum verification. Full GNU userland with networking, SSH, text editors, and games. Boots on hardware spanning 30+ years of x86 architecture. 
 
