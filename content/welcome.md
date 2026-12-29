@@ -34,7 +34,7 @@ Before Intel, I shipped features for **Powercode** — ISP management software r
 
 On my own time, I build **Noodlebot**. It takes a written plan through tests, implementation, independent review, and CI, then hands me a pull request to approve.
 
-[**The Monolith**](https://github.com/tuckermclean/themonolith) cross-compiles a complete bootable Linux system targeting i486 through modern x86 — musl, static binaries, 30 years of hardware supported. [**Personliness**](https://github.com/tuckermclean/personliness) is a live full-stack personality platform scoring historical figures across 36 original psychometric traits, LLM-integrated, deployed on my self-hosted K3s cluster.
+[**The Monolith**](https://github.com/tuckermclean/linux-live-iso-factory) cross-compiles a complete bootable Linux system targeting i486 through modern x86 — musl, static binaries, 30 years of hardware supported. [**Personliness**](https://github.com/tuckermclean/personliness) is a live full-stack personality platform scoring historical figures across 36 original psychometric traits, LLM-integrated, deployed on my self-hosted K3s cluster.
 
 I'm fluent in Linux, Python, Terraform, Ansible, AWS, Docker, Kubernetes, and Node.js. I see systems whole — technical and organizational — and I know what to fix first.
 

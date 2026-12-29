@@ -251,3 +251,11 @@ nodes:
     deps: [T01]
     owns:
       - "tests/unit/agents-doc.test.js"
+  - id: S06
+    name: profile-refresh
+    track: now
+    status: planned
+    summary: Refresh the owner-approved portfolio copy and previews for the DH2i role.
+    deps: [T01, S02, S04]
+    owns:
+      - "tests/unit/profile-refresh.test.js"

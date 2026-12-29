@@ -19,7 +19,7 @@ navLinks:
 
 I started in 1990 with a keyboard and BASIC. Thirty-five plus years later, I'm still solving the same problem: how do you make complex systems reliable, automatable, and understandable to the people who depend on them?
 
-I'm a computer, network and cloud gardener based in Beaverton, Oregon. I've been running Linux since 2002. My favorite part of lab work comes after I've painstakingly built the test environment. I get to sit back and watch the whole thing run and gather data.
+I'm a computer, network and cloud gardener based in Beaverton, Oregon. I've been running Linux since 2002. My favorite part of lab work is being able to hand someone a spec and know they can reproduce the same failure I saw.
 
 **As a Software QA Engineer at DH2i**, I'm building a lab from the ground up. Packer, Terraform, and Ansible turn a JSON spec into a cluster of virtual machines. I wrote the tools that build and validate Microsoft SQL Server clusters running DxEnterprise on Windows and Linux, and on Kubernetes using DxOperator on k3s.
 
