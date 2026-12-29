@@ -164,10 +164,8 @@ nodes:
     track: done
     deps: [T01, I02, F01, F02, F03, F04, F05, S01]
     owns:
-      - "hugo.toml"
       - "assets/jsconfig.json"
       - "content/_index.md"
-      - "layouts/home.html"
       - "assets/js/main.js"
       - "assets/js/window.js"
       - "assets/css/style.css"
@@ -203,9 +201,6 @@ nodes:
       - "layouts/pages/"
       - "layouts/partials/"
       - "layouts/shortcodes/"
-      - "content/intro.md"
-      - "content/resume.md"
-      - "content/welcome.md"
   - id: S05
     name: writings
     status: imported
@@ -259,3 +254,8 @@ nodes:
     deps: [T01, S02, S04]
     owns:
       - "tests/unit/profile-refresh.test.js"
+      - "content/intro.md"
+      - "content/resume.md"
+      - "content/welcome.md"
+      - "hugo.toml"
+      - "layouts/home.html"

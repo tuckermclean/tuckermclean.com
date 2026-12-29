@@ -4,12 +4,14 @@
 |---|---|---|---|
 | now | T01, S02, S04 | none | S |
 
-**Owns:** `tests/unit/profile-refresh.test.js`
+**Owns:** `tests/unit/profile-refresh.test.js`, `content/intro.md`, `content/resume.md`, `content/welcome.md`,
+`hugo.toml`, `layouts/home.html`
 
 ## Purpose
 
 Bring the public profile and link previews up to date with the owner's LinkedIn export and corrections in PR #45.
-S04 provides the three profile pages, S02 the Hugo settings and home template, and T01 the test runner.
+S06 takes ownership of the three profile pages from S04 and the Hugo settings and home template from S02.
+The pages still use S04's layouts and S02's desktop shell. T01 provides the test runner.
 
 ## Tests
 
