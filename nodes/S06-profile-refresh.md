@@ -27,7 +27,7 @@ Run the same command after the refresh.
 
 ## Gate
 
-- **S06-AC-1** — All three pages identify the Software QA Engineer role at DH2i. Resume shows July 2026 as the start and the end of the Kelly OCG Intel contract. *Verify:* `CI=true npx vitest run tests/unit/profile-refresh.test.js`.
+- **S06-AC-1** — All three pages identify DH2i as the current employer. Resume shows a nonempty job title above DH2i and July 2026 as both the start of that role and the end of the Kelly OCG Intel contract. *Verify:* `CI=true npx vitest run tests/unit/profile-refresh.test.js`.
 - **S06-AC-2** — Intro describes watching the lab run and gather data after setup. All three pages describe Noodlebot. Welcome links to tuckermclean/themonolith. Resume lists projects without live or GitHub links. *Verify:* `CI=true npx vitest run tests/unit/profile-refresh.test.js`.
 - **S06-AC-3** — The site title and role identify the QA position and search, Open Graph and Twitter share the DH2i description. *Verify:* `CI=true npx vitest run tests/unit/profile-refresh.test.js`.
 

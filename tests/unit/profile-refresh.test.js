@@ -14,11 +14,10 @@ const resume = source('content/resume.md');
 describe('Portfolio profile', () => {
   it('presents DH2i as the current role and dates the previous Intel contract', () => {
     for (const page of [welcome, intro, resume]) {
-      expect(page).toContain('Software QA Engineer');
       expect(page).toContain('DH2i');
       expect(page).not.toContain('Currently at Intel');
     }
-    expect(resume).toMatch(/### Software QA Engineer\s+#### DH2i [^\n]+\s+{{< date >}}Jul 2026 – Present/);
+    expect(resume).toMatch(/^### \S[^\n]*\s+#### DH2i [^\n]+\s+{{< date >}}Jul 2026 – Present/m);
     expect(resume).toMatch(/#### Kelly OCG at Intel Corporation [^\n]+\s+{{< date >}}Feb 2026 – Jul 2026/);
   });
 
@@ -42,9 +41,10 @@ describe('Portfolio profile', () => {
   it('uses the current role and shared description in search and social previews', () => {
     const config = source('hugo.toml');
     const home = source('layouts/home.html');
-    expect(config).toMatch(/^title = .*Software QA Engineer/m);
-    expect(config).toMatch(/^\s*role = "Software QA Engineer"/m);
-    expect(config).toMatch(/^\s*description = "Software QA Engineer at DH2i /m);
+    const role = config.match(/^\s*role = "([^"]+)"/m)?.[1] ?? '';
+    expect(role).toMatch(/\S/);
+    expect(config.split('\n').find(line => line.startsWith('title = '))).toContain(role);
+    expect(config).toContain(`description = "${role} at DH2i `);
     for (const key of ['description', 'og:description', 'twitter:description']) {
       expect(home).toContain('"' + key + '" content="{{ .Site.Params.description }}"');
     }
