@@ -16,7 +16,7 @@ disableKinds = ['taxonomy', 'term', 'section']
   domain = "tuckermclean.com"
   linkedin = "tucker-mclean"
   github = "tuckermclean"
-  role = "QA &amp; Validation Infrastructure Engineer'"
+  role = "QA & Validation Infrastructure Engineer"
 
 [markup.goldmark.renderer]
   unsafe = true
