@@ -8,7 +8,7 @@ icon: "📜"
 
 ## Summary
 
-I build QA labs at DH2i. After starting as a contractor, I spent **2 years and 4 months as an Intel employee** (Jun 2022 – Sep 2024), moving from network validation to managing Cisco-bound releases.
+I build automated QA labs at DH2i that test SQL Server clusters across Windows, Linux, and Kubernetes. After starting at Intel as a contractor, I spent **2 years and 4 months as an Intel employee** (Jun 2022 – Sep 2024), moving from network validation to managing Cisco-bound releases.
 
 ## Engineering Experience
 
@@ -62,13 +62,13 @@ I build QA labs at DH2i. After starting as a contractor, I spent **2 years and 4
 {{< date >}}Nov 2019 – Mar 2021{{< /date >}}
 
 - Developed features for **Powercode**, an ISP management SaaS serving **300+ ISPs worldwide**. Sole engineer on **DHCP Option 82** relay support and **RADIUS authentication** integration, improving provisioning reliability across the customer base.
-- Built internal test lab from scratch complete with documentation / knowledge base articles. Stack: PHP, MySQL, CentOS, Linux networking.
+- Built an internal test lab from scratch, with documentation and knowledge base articles. Stack: PHP, MySQL, CentOS, Linux networking.
 
 ## Additional Experience
 
-- **Senior Software Engineering Reviewer** · AI/LLM Training Platforms (under NDA) · Feb 2025 – Sep 2025 — Reviewed code and refined engineering specifications and issue reports for LLM training data.
 - **Inventory Clerk — Process Automation** · Randstad/GXO at Applied Materials (Intel Fabs) · Sep 2025 – Jan 2026 — Automated equipment kit tracking with Power Automate, SharePoint, and Excel alongside SAP.
-- **IT Support** · Lakeshore Technical College · Jun – Nov 2019 — Supported Windows and macOS clients on a Windows enterprise network.
+- **Senior Software Engineering Reviewer** · AI/LLM Training Platforms (under NDA) · Feb 2025 – Sep 2025 — Reviewed code and refined engineering specifications and issue reports for LLM training data.
+- **IT Support** · Lakeshore College · Jun – Nov 2019 — Supported Windows and macOS clients on a Windows enterprise network.
 - **Technical Support / Linux System Administrator** · Central Oregon Internet · Mar 2002 – Jun 2003 — Started my Linux career maintaining Debian servers, building spam and virus filters, and supporting Windows, macOS, and Linux clients.
 
 ## Selected Projects
@@ -79,7 +79,7 @@ Built a workflow that turns written plans into pull requests. AI agents write te
 
 ### The Monolith — Cross-Architecture Linux Live ISO Builder
 
-Built a deterministic, Docker-based build system that cross-compiles a complete bootable Linux system targeting i486 through modern x86. Gentoo crossdev toolchain with musl libc. Full attestation stack including Syft, Grype, and SLSA Provenance. Every binary statically linked to eliminate runtime dependencies and minimize seek latency on optical media. SquashFS root with overlayfs, hybrid UEFI and BIOS boot, kernel 6.12 LTS, pinned package versions with checksum verification. Full GNU userland with networking, SSH, text editors, and games. Boots on hardware spanning 30+ years of x86 architecture. 
+Built a deterministic, Docker-based build system that cross-compiles a complete bootable Linux system targeting i486 through modern x86. Gentoo crossdev toolchain with musl libc. Full attestation stack including Syft, Grype, and SLSA Provenance. Every binary statically linked to eliminate runtime dependencies and minimize seek latency on optical media. SquashFS root with overlayfs, hybrid UEFI and BIOS boot, kernel 6.12 LTS, pinned package versions with checksum verification. Full GNU userland with networking, SSH, text editors, and games. Boots on hardware spanning 30+ years of x86 architecture.
 
 ### Personliness — Personality Assessment Platform
 
@@ -98,7 +98,7 @@ Architected and operate a highly available three-node K3s cluster spanning bare 
 <dt>Cloud</dt><dd>AWS (S3, Lambda, API Gateway, CloudFront, Route 53), cloud-native architecture, hybrid cloud</dd>
 <dt>Networking</dt><dd>WireGuard, VLANs, DHCP/Kea, BIND/DNS, PXE/iPXE, 100G+ fiber, switch automation, RADIUS</dd>
 <dt>Languages</dt><dd>Python, Bash, JavaScript/React, PHP, Go, Rust, Lua</dd>
-<dt>Data &amp; Apps</dt><dd>Django, PostgreSQL, Redis, Celery, REST APIs, Grafana, PowerBI, SAP, LLM integration (OpenAI, Anthropic, Ollama)</dd>
+<dt>Data &amp; Apps</dt><dd>Django, PostgreSQL, Redis, Celery, REST APIs, Grafana, Power BI, SAP, LLM integration (OpenAI, Anthropic, Ollama)</dd>
 <dt>Supply Chain</dt><dd>Coverity, Klocwork, Black Duck Binary Analysis, SBOM, open-source license compliance (SWLC)</dd>
 <dt>Build Systems</dt><dd>Release engineering, cross-compilation, automated &amp; deterministic builds</dd>
 <dt>Methods</dt><dd>AI-augmented development, system design, GitOps, CI/CD (GitHub Actions, Jenkins), Power Automate, technical writing</dd>
