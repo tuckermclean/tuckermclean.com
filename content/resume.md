@@ -62,7 +62,7 @@ I build QA labs at DH2i. After starting as a contractor, I spent **2 years and 4
 {{< date >}}Nov 2019 – Mar 2021{{< /date >}}
 
 - Developed features for **Powercode**, an ISP management SaaS serving **300+ ISPs worldwide**. Sole engineer on **DHCP Option 82** relay support and **RADIUS authentication** integration, improving provisioning reliability across the customer base.
-- Built internal test lab and knowledge base from scratch. Stack: PHP, MySQL, CentOS, Linux networking.
+- Built internal test lab from scratch complete with documentation / knowledge base articles. Stack: PHP, MySQL, CentOS, Linux networking.
 
 ## Additional Experience
 
