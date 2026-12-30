@@ -8,7 +8,7 @@ icon: "📜"
 
 ## Summary
 
-I build QA labs at DH2i. After starting as a contractor, I spent **2 years and 4 months as an Intel employee** (Jun 2022 – Sep 2024), moving from network validation to managing Cisco-bound releases.
+I build automated labs at DH2i to test SQL Server clusters on Windows, Linux, and Kubernetes. I joined Intel as a contractor, then spent **2 years and 4 months as an Intel employee** (Jun 2022 – Sep 2024), moving from NIC validation to managing releases for Cisco.
 
 ## Engineering Experience
 
@@ -18,13 +18,13 @@ I build QA labs at DH2i. After starting as a contractor, I spent **2 years and 4
 
 {{< date >}}Jul 2026 – Present{{< /date >}}
 
-- Building a QA lab that provisions VM clusters from JSON using **Packer, Terraform, and Ansible**.
+- Automated VM cluster provisioning from JSON specifications with **Packer, Terraform, and Ansible**.
 - Built tools to deploy and validate **SQL Server** clusters with **DxEnterprise** on Windows, Linux, and Kubernetes (DxOperator on k3s).
 
 ### Intel Corporation | Hillsboro, Oregon
 
-- **Cut environment reproduction time by 50%** for the validation team with a PXE/iPXE provisioning platform.
-- **Owned builds and license compliance** for Intel releases shipping hundreds of components to Cisco.
+- **Cut the time to recreate test environments by 50%** with a PXE/iPXE provisioning system I wrote in Python.
+- **Owned builds and license compliance** for Intel NIC firmware and driver releases to Cisco, each with hundreds of components.
 
 #### Data Center / Systems Administrator (contract via Kelly OCG)
 
@@ -62,13 +62,13 @@ I build QA labs at DH2i. After starting as a contractor, I spent **2 years and 4
 {{< date >}}Nov 2019 – Mar 2021{{< /date >}}
 
 - Developed features for **Powercode**, an ISP management SaaS serving **300+ ISPs worldwide**. Sole engineer on **DHCP Option 82** relay support and **RADIUS authentication** integration, improving provisioning reliability across the customer base.
-- Built internal test lab from scratch complete with documentation / knowledge base articles. Stack: PHP, MySQL, CentOS, Linux networking.
+- Built an internal test lab from scratch, with documentation and knowledge base articles. Stack: PHP, MySQL, CentOS, Linux networking.
 
 ## Additional Experience
 
-- **Senior Software Engineering Reviewer** · AI/LLM Training Platforms (under NDA) · Feb 2025 – Sep 2025 — Reviewed code and refined engineering specifications and issue reports for LLM training data.
 - **Inventory Clerk — Process Automation** · Randstad/GXO at Applied Materials (Intel Fabs) · Sep 2025 – Jan 2026 — Automated equipment kit tracking with Power Automate, SharePoint, and Excel alongside SAP.
-- **IT Support** · Lakeshore Technical College · Jun – Nov 2019 — Supported Windows and macOS clients on a Windows enterprise network.
+- **Senior Software Engineering Reviewer** · AI/LLM Training Platforms (under NDA) · Feb 2025 – Sep 2025 — Reviewed code and refined engineering specifications and issue reports for LLM training data.
+- **IT Support** · Lakeshore College · Jun – Nov 2019 — Supported Windows and macOS clients on a Windows enterprise network.
 - **Technical Support / Linux System Administrator** · Central Oregon Internet · Mar 2002 – Jun 2003 — Started my Linux career maintaining Debian servers, building spam and virus filters, and supporting Windows, macOS, and Linux clients.
 
 ## Selected Projects
@@ -79,7 +79,7 @@ Built a workflow that turns written plans into pull requests. AI agents write te
 
 ### The Monolith — Cross-Architecture Linux Live ISO Builder
 
-Built a deterministic, Docker-based build system that cross-compiles a complete bootable Linux system targeting i486 through modern x86. Gentoo crossdev toolchain with musl libc. Full attestation stack including Syft, Grype, and SLSA Provenance. Every binary statically linked to eliminate runtime dependencies and minimize seek latency on optical media. SquashFS root with overlayfs, hybrid UEFI and BIOS boot, kernel 6.12 LTS, pinned package versions with checksum verification. Full GNU userland with networking, SSH, text editors, and games. Boots on hardware spanning 30+ years of x86 architecture. 
+Built a Docker-based build system that cross-compiles a bootable Linux distribution for x86 systems spanning 30+ years of hardware. Statically linked userland with Gentoo crossdev and musl. Automated QEMU tests verify BIOS and UEFI boot, networking, storage, and graphical environments. Supply chain controls include pinned dependencies, checksum verification, SBOM generation, and build provenance.
 
 ### Personliness — Personality Assessment Platform
 
@@ -92,13 +92,13 @@ Architected and operate a highly available three-node K3s cluster spanning bare 
 ## Technical Skills
 
 <dl class="skills-grid">
-<dt>Test Automation</dt><dd>Packer, Terraform, Ansible, Microsoft SQL Server clustering, DxEnterprise, DxOperator</dd>
+<dt>Test Infrastructure</dt><dd>Packer, Terraform, Ansible, Microsoft SQL Server clustering, DxEnterprise, DxOperator</dd>
 <dt>Platforms</dt><dd>Linux (Debian, Ubuntu, RHEL, Arch, Gentoo), BSD, Windows Server, VMware ESXi, Proxmox</dd>
 <dt>Infrastructure</dt><dd>Kubernetes/K3s, Docker, Helm, FluxCD, Terraform, Ansible/AWX, Traefik, Nginx, Longhorn, JuiceFS, FOG</dd>
 <dt>Cloud</dt><dd>AWS (S3, Lambda, API Gateway, CloudFront, Route 53), cloud-native architecture, hybrid cloud</dd>
 <dt>Networking</dt><dd>WireGuard, VLANs, DHCP/Kea, BIND/DNS, PXE/iPXE, 100G+ fiber, switch automation, RADIUS</dd>
 <dt>Languages</dt><dd>Python, Bash, JavaScript/React, PHP, Go, Rust, Lua</dd>
-<dt>Data &amp; Apps</dt><dd>Django, PostgreSQL, Redis, Celery, REST APIs, Grafana, PowerBI, SAP, LLM integration (OpenAI, Anthropic, Ollama)</dd>
+<dt>Data &amp; Apps</dt><dd>Django, PostgreSQL, Redis, Celery, REST APIs, Grafana, Power BI, SAP, LLM integration (OpenAI, Anthropic, Ollama)</dd>
 <dt>Supply Chain</dt><dd>Coverity, Klocwork, Black Duck Binary Analysis, SBOM, open-source license compliance (SWLC)</dd>
 <dt>Build Systems</dt><dd>Release engineering, cross-compilation, automated &amp; deterministic builds</dd>
 <dt>Methods</dt><dd>AI-augmented development, system design, GitOps, CI/CD (GitHub Actions, Jenkins), Power Automate, technical writing</dd>
