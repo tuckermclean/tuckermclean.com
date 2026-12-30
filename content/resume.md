@@ -8,11 +8,11 @@ icon: "📜"
 
 ## Summary
 
-Software QA Engineer based in Beaverton, Oregon. I build automated labs that reproduce complex environments and test how they behave across Windows, Linux, and Kubernetes. I've worked with Linux since 2002. At Intel, I cut environment reproduction time in half for my validation team and managed release builds and software legal compliance for Cisco-bound network drivers.
+QA &amp; Validation Infrastructure Engineer based in Beaverton, Oregon. I build automated labs that reproduce complex environments and test how they behave across Windows, Linux, and Kubernetes. I've worked with Linux since 2002. At Intel, I cut environment reproduction time in half for my validation team and managed release builds and software legal compliance for Cisco-bound network drivers.
 
 ## Professional Experience
 
-### QA &amp; Validation Infrastructure Engineer
+### Software QA Engineer
 
 #### DH2i | Clackamas, Oregon
 
