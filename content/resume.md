@@ -12,7 +12,7 @@ Software QA Engineer based in Beaverton, Oregon. I build automated labs that rep
 
 ## Professional Experience
 
-### Software QA Engineer
+### QA &amp; Validation Infrastructure Engineer
 
 #### DH2i | Clackamas, Oregon
 
