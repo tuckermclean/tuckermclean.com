@@ -22,6 +22,9 @@ It should fail because Intel is still current, the project links are stale and t
 Run the same command after the refresh.
 For the experience reorganization, the red target fails on the previous single experience section.
 Check the rendered résumé at desktop and mobile widths for the placement of the Intel highlights.
+Print the résumé window from Chromium at 90% on US Letter with half-inch margins. On page one, verify
+that the summary gives Intel employment as 2 years and 4 months (June 2022 through September 2024)
+and that the two employee roles and two contract roles fit with their dates.
 
 ## Changes
 
@@ -35,7 +38,7 @@ Check the rendered résumé at desktop and mobile widths for the placement of th
 - **S06-AC-1** — All three pages identify DH2i as the current employer. Resume shows a nonempty job title above DH2i and July 2026 as both the start of that role and the end of the Kelly OCG Intel contract. *Verify:* `CI=true npx vitest run tests/unit/profile-refresh.test.js`.
 - **S06-AC-2** — Intro describes watching the lab run and gather data after setup. All three pages describe Noodlebot. Welcome links to tuckermclean/themonolith. Resume lists projects without live or GitHub links. *Verify:* `CI=true npx vitest run tests/unit/profile-refresh.test.js`.
 - **S06-AC-3** — The site title and role identify the QA position and search, Open Graph and Twitter share the DH2i description. *Verify:* `CI=true npx vitest run tests/unit/profile-refresh.test.js`.
-- **S06-AC-4** — Engineering Experience lists DH2i, Intel and Bertram in order. Intel shows four individually dated roles and identifies both Kelly OCG contracts. Additional Experience follows with the two 2025 assignments and earlier support work. *Verify:* `CI=true npx vitest run tests/unit/profile-refresh.test.js` and inspect the rendered résumé.
+- **S06-AC-4** — Engineering Experience lists DH2i, Intel and Bertram in order. The first printed page shows the Intel employee tenure and four individually dated roles, with both Kelly OCG contracts labeled. Additional Experience follows with the two 2025 assignments and earlier support work. *Verify:* `CI=true npx vitest run tests/unit/profile-refresh.test.js` and the print check above.
 
 ## Risks
 
