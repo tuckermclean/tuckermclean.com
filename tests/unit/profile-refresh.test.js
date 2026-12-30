@@ -18,7 +18,32 @@ describe('Portfolio profile', () => {
       expect(page).not.toContain('Currently at Intel');
     }
     expect(resume).toMatch(/^### \S[^\n]*\s+#### DH2i [^\n]+\s+{{< date >}}Jul 2026 – Present/m);
-    expect(resume).toMatch(/#### Kelly OCG at Intel Corporation [^\n]+\s+{{< date >}}Feb 2026 – Jul 2026/);
+    expect(resume).toMatch(/^#### [^\n]*Kelly OCG[^\n]*\s+{{< date >}}Feb 2026 – Jul 2026/m);
+  });
+
+  it('groups the Intel roles between DH2i and Bertram ahead of additional experience', () => {
+    const sections = resume.split(/^## /m);
+    const engineering = sections.find(section => section.startsWith('Engineering Experience\n'));
+    const additional = sections.find(section => section.startsWith('Additional Experience\n'));
+    expect(engineering).toBeDefined();
+    expect(additional).toBeDefined();
+    expect(sections.indexOf(engineering)).toBeLessThan(sections.indexOf(additional));
+
+    const jobs = engineering.split(/^### /m).slice(1);
+    expect(jobs).toHaveLength(3);
+    expect(jobs[0]).toContain('DH2i');
+    expect(jobs[1]).toMatch(/^Intel Corporation\b/);
+    expect(jobs[2]).toContain('Bertram Communications');
+
+    const roles = [...jobs[1].matchAll(/^#### ([^\n]+)\s+{{< date >}}([^\n]+){{< \/date >}}/gm)];
+    expect(roles.map(([, heading, dates]) => [dates, heading.includes('Kelly OCG')])).toEqual([
+      ['Feb 2026 – Jul 2026', true],
+      ['Apr 2024 – Sep 2024', false],
+      ['Jun 2022 – Apr 2024', false],
+      ['Aug 2021 – Jun 2022', true],
+    ]);
+    expect(additional).toContain('Sep 2025 – Jan 2026');
+    expect(additional).toContain('Feb 2025 – Sep 2025');
   });
 
   it('describes watching the lab collect data after setting it up', () => {
