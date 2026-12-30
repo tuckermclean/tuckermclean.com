@@ -25,7 +25,8 @@ that idea.
 5. End-to-end tests assert what is observable in the DOM and the URL, not internals.
 6. Page and post text is the owner's. A node may change markup and front matter, never the owner's words.
    The owner authorizes S06 alone to refresh the professional copy on Welcome, Intro and Resume from the supplied
-   LinkedIn export and the owner's corrections in PR #45.
+   LinkedIn export and the owner's corrections in PR #45, including the owner's follow-up request to group the
+   Intel roles and move shorter assignments into Additional Experience on Resume.
 
 ## 3. State
 
