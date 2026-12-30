@@ -8,9 +8,9 @@ icon: "📜"
 
 ## Summary
 
-QA &amp; Validation Infrastructure Engineer based in Beaverton, Oregon. I build automated labs that reproduce complex environments and test how they behave across Windows, Linux, and Kubernetes. I've worked with Linux since 2002. At Intel, I cut environment reproduction time in half for my validation team and managed release builds and software legal compliance for Cisco-bound network drivers.
+I build QA labs at DH2i. At Intel, I went from contract network validation to managing Cisco-bound releases.
 
-## Professional Experience
+## Engineering Experience
 
 ### Software QA Engineer
 
@@ -18,66 +18,42 @@ QA &amp; Validation Infrastructure Engineer based in Beaverton, Oregon. I build 
 
 {{< date >}}Jul 2026 – Present{{< /date >}}
 
-- Building a QA lab that provisions VM clusters from a JSON specification using **Packer, Terraform, and Ansible**.
-- Built tools to deploy and validate **Microsoft SQL Server** clusters running **DxEnterprise** on Windows, Linux, and Kubernetes (**DxOperator** on k3s).
+- Building a QA lab that provisions VM clusters from JSON using **Packer, Terraform, and Ansible**.
+- Built tools to deploy and validate **SQL Server** clusters with **DxEnterprise** on Windows, Linux, and Kubernetes (DxOperator on k3s).
 
-### Data Center / Systems Administrator
+### Intel Corporation | Hillsboro, Oregon
 
-#### Kelly OCG at Intel Corporation | Hillsboro, Oregon
+- **Cut environment reproduction time by 50%** for the validation team with a PXE/iPXE provisioning platform.
+- **Owned builds and license compliance** for Intel releases shipping hundreds of components to Cisco.
+
+#### Data Center / Systems Administrator (contract via Kelly OCG)
 
 {{< date >}}Feb 2026 – Jul 2026{{< /date >}}
 
-- Automated IT lab compute infrastructure using **Ansible, AWX, FOG** and **Python** for OS provisioning and configuration management across Intel's Global IT Lab Compute.
-- Built data visualization dashboards in **Grafana** and proprietary Intel tools to surface provisioning metrics and failure rates across lab environments.
+- Automated OS provisioning and configuration across Intel's Global IT Lab Compute with **Ansible, AWX, FOG, and Python**.
+- Built **Grafana** dashboards to track provisioning metrics and failure rates across labs.
 
-### Inventory Clerk — Process Automation
-
-#### Randstad/GXO at Applied Materials (Intel Fabs) | Hillsboro, Oregon
-
-{{< date >}}Sep 2025 – Jan 2026{{< /date >}}
-
-- Tracked movement of equipment kits in **SAP** across Intel semiconductor fabrication facilities.
-- Built **Power Automate** workflows and **SharePoint/Excel** automation that replaced manual tracking processes for fab equipment logistics.
-
-### Senior Software Engineering Reviewer
-
-#### AI/LLM Training Platforms (under NDA) | Remote
-
-{{< date >}}Feb 2025 – Sep 2025{{< /date >}}
-
-- Senior-level code review and software engineering spec work for contracts producing training data for large language models.
-- Performed augmentation passes on engineering specifications and issue tracker content; reviewed code submissions for technical correctness and quality.
-
-### Technology Project/Program Management Analyst
-*Acting role: Software Legal Compliance Liaison & Release Engineer*
-
-#### Intel Corporation | Hillsboro, Oregon
+#### Technology Project/Program Management Analyst
 
 {{< date >}}Apr 2024 – Sep 2024{{< /date >}}
 
-- Owned **software legal compliance (SWLC)** process for network interface drivers and firmware releases to top-tier accounts including Cisco.
-- Ran static analysis (**Coverity**, previously **Klocwork**) and composition analysis (**Black Duck Protex** & **Black Duck Binary Analysis**) on all built components — releases shipped only when analysis was green.
-- Built multi-hundred-component **release projects for Cisco** — assembling drivers, firmware, and tools into validated release packages, personally performing the builds and managing the full compliance audit trail.
-- Coordinated with PSIRT to track technical and security advisories across product lines. Point of contact for security advisory coordination and disclosure.
+*Acting Software Legal Compliance Liaison & Release Engineer*
 
-### Network Product Validation Technician
+- Gated releases on static analysis (**Coverity**, previously **Klocwork**) and software composition analysis (**Black Duck Protex** and **Black Duck Binary Analysis**). Maintained the compliance audit trail.
+- Coordinated security advisories and disclosures with PSIRT across product lines.
 
-#### Intel Corporation | Hillsboro, Oregon
+#### Network Product Validation Technician
 
 {{< date >}}Jun 2022 – Apr 2024{{< /date >}}
 
-- Designed and deployed an automated **OS provisioning platform (PXE/iPXE)** that **cut environment reproduction time by 50%** across the validation team.
-- Validated NIC firmware, drivers, and virtualization workloads across Linux, ESXi, and Windows at scale.
+- Validated NIC firmware, drivers, and virtualization workloads across Linux, ESXi, and Windows. Helped the team reproduce complex customer issues.
 - Wired **100G fiber backbones** and built **Python automation** for switch management, OS deployment, and test orchestration.
-- Provided senior-level technical guidance in the network validation lab — the go-to resource for complex reproduction environments.
 
-### Engineer I — Network Validation
-
-#### Kelly OCG at Intel Corporation | Hillsboro, Oregon
+#### Engineer I — Network Validation (contract via Kelly OCG)
 
 {{< date >}}Aug 2021 – Jun 2022{{< /date >}}
 
-- Built customer issue-reproduction environments for Linux and Windows networking stacks. Authored automation for validation and data collection that became team-standard tooling.
+- Reproduced customer networking issues on Linux and Windows. Built validation and data collection tools the team adopted as standard.
 
 ### Technical Support & Developer
 
@@ -88,13 +64,12 @@ QA &amp; Validation Infrastructure Engineer based in Beaverton, Oregon. I build 
 - Developed features for **Powercode**, an ISP management SaaS serving **300+ ISPs worldwide**. Sole engineer on **DHCP Option 82** relay support and **RADIUS authentication** integration, improving provisioning reliability across the customer base.
 - Built internal test lab and knowledge base from scratch. Stack: PHP, MySQL, CentOS, Linux networking.
 
-### Earlier Career
+## Additional Experience
 
-{{< date >}}2002 – 2019{{< /date >}}
-
-- **Lakeshore Technical College** — Supported Windows and macOS clients on a Windows enterprise network (Jun – Nov 2019)
-- **Central Oregon Internet** — Maintained Debian servers, built spam and virus filters, and supported Windows, macOS, and Linux clients (Mar 2002 – Jun 2003)
-- Continuous self-directed work in open-source systems, Linux administration, networking, and automation throughout this period.
+- **Senior Software Engineering Reviewer** · AI/LLM Training Platforms (under NDA) · Feb 2025 – Sep 2025 — Reviewed code and refined engineering specifications and issue reports for LLM training data.
+- **Inventory Clerk — Process Automation** · Randstad/GXO at Applied Materials (Intel Fabs) · Sep 2025 – Jan 2026 — Automated equipment kit tracking with Power Automate, SharePoint, and Excel alongside SAP.
+- **IT Support** · Lakeshore Technical College · Jun – Nov 2019 — Supported Windows and macOS clients on a Windows enterprise network.
+- **Technical Support / Linux System Administrator** · Central Oregon Internet · Mar 2002 – Jun 2003 — Started my Linux career maintaining Debian servers, building spam and virus filters, and supporting Windows, macOS, and Linux clients.
 
 ## Selected Projects
 

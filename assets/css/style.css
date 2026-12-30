@@ -515,6 +515,22 @@ Resume Styles
     clear: both;
 }
 
+@media screen and (min-width: 769px) {
+    .resume-content h2 {
+        padding-block: 0.25rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .resume-content h4:has(+ p.date),
+    .resume-content h4 + p.date {
+        margin-block: 0.5rem;
+    }
+
+    .resume-content h3 {
+        margin-top: 0.75rem;
+    }
+}
+
 @media (max-width: 768px) {
     .resume-content p.date {
         margin-top: 0;
