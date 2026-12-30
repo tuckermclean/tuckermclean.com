@@ -8,7 +8,7 @@ icon: "📜"
 
 ## Summary
 
-I build QA labs at DH2i. At Intel, I went from contract network validation to managing Cisco-bound releases.
+I build QA labs at DH2i. After starting as a contractor, I spent **2 years and 4 months as an Intel employee** (Jun 2022 – Sep 2024), moving from network validation to managing Cisco-bound releases.
 
 ## Engineering Experience
 
